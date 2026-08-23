@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 3,
+  "name": "Modern Variable",
+  "slug": "semi-compatible",
+  "mode": "light",
+  "intent": "Modern, approachable operations UI with brighter blue emphasis and generous room for customization.",
+  "tokens": {
+    "background": "#f7f8fa",
+    "surface": "#ffffff",
+    "surfaceStrong": "#f1f4f9",
+    "foreground": "#1f2329",
+    "mutedForeground": "#646a73",
+    "primary": "#2458d6",
+    "primaryForeground": "#ffffff",
+    "border": "#e5e8ef",
+    "success": "#0a6b3b",
+    "error": "#a52b2b",
+    "warning": "#7a4800",
+    "radius": "0.8rem",
+    "density": "airy",
+    "motionIntensity": "restrained",
+    "imageTreatment": "Friendly neutral surfaces with subtle blue-tinted panels and calm hierarchy.",
+    "copyTone": "Helpful, modern, and easy to understand."
+  },
+  "rules": [
+    "Use breathing room to separate workflows without adding heavy dividers.",
+    "Keep interaction states obvious through fill, label, and focus changes.",
+    "Reserve brighter blue for actions and selected navigation."
+  ]
+}
+

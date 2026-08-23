@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 3,
+  "name": "Warm Editorial",
+  "slug": "warm-editorial",
+  "mode": "light",
+  "intent": "A tactile, human editorial direction for lifestyle stories and limited collections.",
+  "tokens": {
+    "background": "#fbf7f0",
+    "surface": "#fffdf9",
+    "surfaceStrong": "#efe5d8",
+    "foreground": "#2b2118",
+    "mutedForeground": "#695d52",
+    "primary": "#8f4528",
+    "primaryForeground": "#ffffff",
+    "border": "#d9ccbd",
+    "success": "#42684c",
+    "error": "#a33b33",
+    "warning": "#8a5a14",
+    "radius": "0.8rem",
+    "density": "balanced",
+    "motionIntensity": "restrained",
+    "imageTreatment": "natural light, warm material detail, and quiet editorial crops",
+    "copyTone": "warm, considered, descriptive without sentimentality"
+  },
+  "rules": [
+    "Use warmth through surfaces and imagery, not decorative gradients.",
+    "Keep body text neutral enough for long-form reading.",
+    "Retain the same interaction states and accessibility rules as the default theme."
+  ]
+}

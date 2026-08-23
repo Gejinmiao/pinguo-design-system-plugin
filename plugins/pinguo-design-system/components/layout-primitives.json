@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 3,
+  "primitives": {
+    "shell": {"className": "pg-shell", "purpose": "Centered maximum-width content container."},
+    "section": {"className": "pg-section", "purpose": "Vertical page rhythm with responsive spacing."},
+    "stack": {"className": "pg-stack", "purpose": "Vertical flow with a controlled gap."},
+    "cluster": {"className": "pg-cluster", "purpose": "Wrapping horizontal group for actions or metadata."},
+    "grid": {"className": "pg-grid", "purpose": "Responsive equal-column collection."},
+    "split": {"className": "pg-split", "purpose": "Two-part text/media or content/action layout."},
+    "frame": {"className": "pg-frame", "purpose": "Aspect-ratio media container."}
+  },
+  "rules": {
+    "contentMax": "72rem",
+    "readingMax": "42rem",
+    "desktopGrid": 12,
+    "mobileGrid": 4,
+    "touchTargetMinimum": "44px"
+  }
+}

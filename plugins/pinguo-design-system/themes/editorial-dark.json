@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 3,
+  "name": "Editorial Dark",
+  "slug": "editorial-dark",
+  "mode": "dark",
+  "intent": "High-contrast product narrative for launches and premium campaigns.",
+  "tokens": {
+    "background": "#0a0a0a",
+    "surface": "#1c1c1e",
+    "surfaceStrong": "#3a3a3c",
+    "foreground": "#f5f5f7",
+    "mutedForeground": "#aeaeb2",
+    "primary": "#66abff",
+    "primaryForeground": "#0a0a0a",
+    "border": "#3a3a3c",
+    "success": "#71b98a",
+    "error": "#ff817b",
+    "warning": "#ffc266",
+    "radius": "1.2rem",
+    "density": "airy",
+    "motionIntensity": "restrained",
+    "imageTreatment": "dark studio background with restrained cool highlights",
+    "copyTone": "composed, technical, quietly confident"
+  },
+  "rules": [
+    "Use high-contrast text and never rely on color alone for state.",
+    "Reserve gradients for a hero or campaign banner.",
+    "Keep secondary text readable against every dark surface."
+  ]
+}

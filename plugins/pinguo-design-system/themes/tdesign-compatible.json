@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 3,
+  "name": "Connector Blue",
+  "slug": "tdesign-compatible",
+  "mode": "light",
+  "intent": "Inclusive, connected enterprise operations with precise blue actions and compact information density.",
+  "tokens": {
+    "background": "#f5f7fa",
+    "surface": "#ffffff",
+    "surfaceStrong": "#f0f2f5",
+    "foreground": "#1f1f1f",
+    "mutedForeground": "#606773",
+    "primary": "#0052d9",
+    "primaryForeground": "#ffffff",
+    "border": "#e7e7e7",
+    "success": "#176b43",
+    "error": "#a12a22",
+    "warning": "#7a4100",
+    "radius": "0.5rem",
+    "density": "compact",
+    "motionIntensity": "restrained",
+    "imageTreatment": "Neutral operational surfaces with restrained blue emphasis and no decorative imagery required.",
+    "copyTone": "Inclusive, direct, and service-oriented."
+  },
+  "rules": [
+    "Keep blue concentrated in primary actions, current navigation, and focus states.",
+    "Use compact rows and clear grouping for dense enterprise workflows.",
+    "Preserve explicit text labels for statuses and accessible focus indicators."
+  ]
+}
+

@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 3,
+  "patterns": [
+    {
+      "slug": "product-landing",
+      "name": "Product Landing",
+      "sections": [
+        {"contract": "navigation", "variant": "global"},
+        {"contract": "hero", "variant": "product"},
+        {"contract": "feature-grid", "variant": "3-up"},
+        {"contract": "product-grid", "variant": "3-up"},
+        {"contract": "comparison-table", "variant": "3-column"},
+        {"contract": "support-strip", "variant": "3-up"},
+        {"contract": "footer", "variant": "compact"}
+      ],
+      "guidance": "Move from a single product promise to education, choice, and purchase reassurance."
+    },
+    {
+      "slug": "commerce-store",
+      "name": "Commerce Store",
+      "sections": [
+        {"contract": "navigation", "variant": "global"},
+        {"contract": "hero", "variant": "store"},
+        {"contract": "category-rail", "variant": "chips"},
+        {"contract": "search-filter", "variant": "search-and-filters"},
+        {"contract": "product-grid", "variant": "4-up"},
+        {"contract": "comparison-table", "variant": "4-column"},
+        {"contract": "support-strip", "variant": "3-up"},
+        {"contract": "footer", "variant": "multi-column"}
+      ],
+      "guidance": "Keep product discovery, price, availability, and model choice easy to scan."
+    },
+    {
+      "slug": "editorial-campaign",
+      "name": "Editorial Campaign",
+      "sections": [
+        {"contract": "navigation", "variant": "global"},
+        {"contract": "hero", "variant": "campaign"},
+        {"contract": "story-sequence", "variant": "alternating"},
+        {"contract": "feature-stripe", "variant": "metrics"},
+        {"contract": "quote-proof", "variant": "quote"},
+        {"contract": "cta-band", "variant": "contrast"},
+        {"contract": "footer", "variant": "compact"}
+      ],
+      "guidance": "Use short headlines, deliberate pacing, strong art direction, and few actions."
+    },
+    {
+      "slug": "content-dashboard",
+      "name": "Content Dashboard",
+      "sections": [
+        {"contract": "navigation", "variant": "global"},
+        {"contract": "search-filter", "variant": "search-and-filters"},
+        {"contract": "feature-grid", "variant": "4-up"},
+        {"contract": "footer", "variant": "compact"}
+      ],
+      "guidance": "Use compact information hierarchy, explicit filters, visible state, and accessible tables or cards."
+    }
+  ]
+}

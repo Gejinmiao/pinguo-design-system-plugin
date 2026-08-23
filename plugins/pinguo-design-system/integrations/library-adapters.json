@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "purpose": "Map Pinguo semantic components to official source packages or source-owned shadcn primitives without changing page semantics.",
+  "installation": {
+    "npm": "npm install tdesign-react @arco-design/web-react @douyinfe/semi-ui antd clsx tailwind-merge class-variance-authority @radix-ui/react-slot",
+    "note": "Install only the libraries selected by the product brief when bundle size matters. The adapter contract remains stable across choices."
+  },
+  "libraries": {
+    "tdesign": {
+      "package": "tdesign-react",
+      "styleEntry": "tdesign-react/es/style/index.css",
+      "officialHomepage": "https://tdesign.tencent.com/",
+      "theme": "themes/tdesign-compatible.json",
+      "components": { "button": "Button", "input": "Input", "select": "Select", "tag": "Tag", "table": "Table", "dialog": "Dialog" }
+    },
+    "arco": {
+      "package": "@arco-design/web-react",
+      "styleEntry": "@arco-design/web-react/dist/css/arco.css",
+      "officialHomepage": "https://arco.design/",
+      "theme": "themes/arco-compatible.json",
+      "components": { "button": "Button", "input": "Input", "select": "Select", "tag": "Tag", "table": "Table", "dialog": "Modal" }
+    },
+    "semi": {
+      "package": "@douyinfe/semi-ui",
+      "styleEntry": "@douyinfe/semi-ui/lib/es/_base/base.css",
+      "officialHomepage": "https://semi.design/zh-CN",
+      "theme": "themes/semi-compatible.json",
+      "components": { "button": "Button", "input": "Input", "select": "Select", "tag": "Tag", "table": "Table", "dialog": "Modal" }
+    },
+    "antd": {
+      "package": "antd",
+      "styleEntry": "antd/dist/reset.css",
+      "officialHomepage": "https://ant.design/index-cn",
+      "theme": "themes/antd-compatible.json",
+      "components": { "button": "Button", "input": "Input", "select": "Select", "tag": "Tag", "table": "Table", "dialog": "Modal" }
+    },
+    "shadcn": {
+      "distribution": "source",
+      "officialHomepage": "https://ui.shadcn.com/",
+      "theme": "themes/shadcn-compatible.json",
+      "dependencies": ["class-variance-authority", "clsx", "tailwind-merge", "@radix-ui/react-slot", "@radix-ui/react-dialog", "@radix-ui/react-select"],
+      "sourceTemplates": ["integrations/shadcn/button.tsx", "integrations/shadcn/input.tsx", "integrations/shadcn/badge.tsx", "integrations/shadcn/utils.ts"],
+      "components": { "button": "Button source", "input": "Input source", "select": "Select source", "tag": "Badge source", "table": "native table + local primitives", "dialog": "Dialog source" }
+    }
+  },
+  "semanticMapping": {
+    "button": { "contract": "button", "states": ["default", "hover", "focus", "disabled", "loading"] },
+    "input": { "contract": "input", "states": ["default", "focus", "disabled", "error"] },
+    "select": { "contract": "select", "states": ["default", "focus", "disabled", "error"] },
+    "tag": { "contract": "badge", "states": ["default"] },
+    "table": { "contract": "data-table", "states": ["default", "selected", "disabled"] },
+    "dialog": { "contract": "modal", "states": ["closed", "open"] }
+  }
+}
+

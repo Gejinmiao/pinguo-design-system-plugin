@@ -1,0 +1,265 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pinguo Design System — Agent Demo</title>
+  <link rel="stylesheet" href="../colors_and_type.css">
+  <link rel="stylesheet" href="../styles/components.scoped.css">
+</head>
+<body class="pg-system pg-theme-pinguo-default" id="app">
+  <header class="pg-nav">
+    <div class="pg-shell pg-nav-inner">
+      <a class="pg-brand" href="#top">Pinguo</a>
+      <nav aria-label="Primary navigation">
+        <ul class="pg-nav-links">
+          <li><a class="pg-nav-link" aria-current="page" href="#products">Products</a></li>
+          <li><a class="pg-nav-link" href="#compare">Compare</a></li>
+          <li><a class="pg-nav-link" href="#system-states">System</a></li>
+          <li>
+            <label class="pg-visually-hidden" for="theme-select">Theme</label>
+            <select class="pg-select pg-theme-select" id="theme-select">
+              <option value="pinguo-default">Pinguo Default</option>
+              <option value="editorial-dark">Editorial Dark</option>
+              <option value="warm-editorial">Warm Editorial</option>
+            </select>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="pg-hero">
+      <div class="pg-shell">
+        <p class="pg-eyebrow">Pinguo Lens Pro</p>
+        <h1 class="pg-display">Make room for the moment.</h1>
+        <p class="pg-copy">A compact capture system for people who want the clarity of a studio setup without carrying one.</p>
+        <div class="pg-actions pg-actions-center">
+          <a class="pg-btn pg-btn-primary" href="#products">Shop Lens Pro</a>
+          <a class="pg-btn pg-btn-text" href="#compare">Compare models →</a>
+        </div>
+        <div class="pg-visual" role="img" aria-label="Placeholder for a centered Lens Pro product photograph">◌</div>
+      </div>
+    </section>
+
+    <section class="pg-section pg-section-muted" id="products">
+      <div class="pg-shell pg-stack">
+        <div class="pg-section-header">
+          <p class="pg-eyebrow">Choose your setup</p>
+          <h2 class="pg-heading">A focused lineup for every kind of making.</h2>
+        </div>
+
+        <nav class="pg-category-rail" aria-label="Product categories">
+          <a aria-current="page" href="#products">All products</a>
+          <a href="#products">Cameras</a>
+          <a href="#products">Lenses</a>
+          <a href="#products">Accessories</a>
+        </nav>
+
+        <div class="pg-search-filter">
+          <div class="pg-field">
+            <label class="pg-label" for="product-search">Search products</label>
+            <input class="pg-input" id="product-search" type="search" placeholder="Try “pro” or “air”">
+          </div>
+          <div class="pg-field">
+            <label class="pg-label" for="product-sort">Sort</label>
+            <select class="pg-select" id="product-sort">
+              <option>Featured</option>
+              <option>Price: low to high</option>
+              <option>Price: high to low</option>
+            </select>
+          </div>
+        </div>
+
+        <p class="pg-muted" id="result-summary" aria-live="polite">3 products</p>
+        <div class="pg-product-grid" id="product-grid">
+          <article class="pg-card pg-product-card" data-product="pro lens">
+            <div class="pg-media" role="img" aria-label="Placeholder for Lens Pro product photography">Lens Pro</div>
+            <p class="pg-eyebrow">New this season</p>
+            <h3 class="pg-card-title">Pinguo Lens Pro</h3>
+            <p class="pg-card-copy">Full-frame detail, fast sync, and a body made for daily carry.</p>
+            <p class="pg-price">From $999</p>
+            <a class="pg-btn pg-btn-primary" href="#compare">Explore Pro</a>
+          </article>
+          <article class="pg-card pg-product-card" data-product="air camera">
+            <div class="pg-media" role="img" aria-label="Placeholder for Air Cam product photography">Air Cam</div>
+            <p class="pg-eyebrow">Creator kit</p>
+            <h3 class="pg-card-title">Pinguo Air Cam</h3>
+            <p class="pg-card-copy">Lightweight capture with a quiet workflow from street to edit.</p>
+            <p class="pg-price">From $749</p>
+            <a class="pg-btn pg-btn-primary" href="#compare">Explore Air</a>
+          </article>
+          <article class="pg-card pg-product-card" data-product="dock accessory">
+            <div class="pg-media" role="img" aria-label="Placeholder for Dock One product photography">Dock One</div>
+            <p class="pg-eyebrow">Studio ready</p>
+            <h3 class="pg-card-title">Pinguo Dock One</h3>
+            <p class="pg-card-copy">One calm place to charge, sync, and keep the next edit moving.</p>
+            <p class="pg-price">From $299</p>
+            <a class="pg-btn pg-btn-primary" href="#support">See accessories</a>
+          </article>
+        </div>
+        <div class="pg-alert" id="empty-state" role="status" hidden>
+          <strong>No matching products</strong>
+          <span>Try a broader product name or category.</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="pg-section" id="compare">
+      <div class="pg-shell">
+        <div class="pg-section-header">
+          <p class="pg-eyebrow">Compare models</p>
+          <h2 class="pg-heading">Choose the rhythm that fits your work.</h2>
+        </div>
+        <div class="pg-compare">
+          <table>
+            <caption class="pg-visually-hidden">Feature comparison between Pinguo Air and Pinguo Pro</caption>
+            <thead><tr><th scope="col">Specification</th><th scope="col">Air</th><th class="pg-recommended" scope="col">Pro · Recommended</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Battery life</th><td>16h</td><td>20h</td></tr>
+              <tr><th scope="row">Storage</th><td>512GB</td><td>1TB</td></tr>
+              <tr><th scope="row">Camera system</th><td>48MP</td><td>48MP + telephoto</td></tr>
+              <tr><th scope="row">Cloud sync</th><td>Included</td><td aria-disabled="true">Studio tier required</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="pg-section pg-section-muted" id="system-states">
+      <div class="pg-shell">
+        <div class="pg-section-header">
+          <p class="pg-eyebrow">System states</p>
+          <h2 class="pg-heading">Clear behavior in every state.</h2>
+        </div>
+        <div class="pg-grid pg-grid-2">
+          <div class="pg-card pg-stack">
+            <div class="pg-tabs" role="tablist" aria-label="Setup information">
+              <button class="pg-tab" id="tab-overview" type="button" role="tab" aria-selected="true" aria-controls="panel-overview">Overview</button>
+              <button class="pg-tab" id="tab-delivery" type="button" role="tab" aria-selected="false" aria-controls="panel-delivery">Delivery</button>
+              <button class="pg-tab" type="button" role="tab" aria-selected="false" disabled>Unavailable</button>
+            </div>
+            <div class="pg-tab-panel" id="panel-overview" role="tabpanel" aria-labelledby="tab-overview">Everything needed for a calm first setup.</div>
+            <div class="pg-tab-panel" id="panel-delivery" role="tabpanel" aria-labelledby="tab-delivery" hidden>Free tracked delivery on every current model.</div>
+            <details class="pg-accordion">
+              <summary>What is included?</summary>
+              <div class="pg-accordion-body">Camera body, charge cable, setup guide, and one year of standard cloud sync.</div>
+            </details>
+            <div class="pg-alert pg-alert-success" role="status"><strong>Ready to sync</strong><span>Your setup passes the compatibility check.</span></div>
+          </div>
+
+          <form class="pg-card pg-stack" novalidate>
+            <div class="pg-field pg-has-error">
+              <label class="pg-label" for="setup-email">Setup email</label>
+              <input class="pg-input" id="setup-email" type="email" value="invalid-address" aria-invalid="true" aria-describedby="setup-email-error">
+              <p class="pg-field-error" id="setup-email-error">Enter a complete email address.</p>
+            </div>
+            <label class="pg-choice"><input type="checkbox" checked>Include guided setup</label>
+            <label class="pg-choice"><input type="checkbox" disabled>Priority studio onboarding</label>
+            <div class="pg-cluster">
+              <button class="pg-btn pg-btn-primary" id="open-dialog" type="button">Review setup</button>
+              <button class="pg-btn pg-btn-secondary pg-is-loading" type="button" aria-busy="true" disabled>Checking</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="pg-section" id="support">
+      <div class="pg-shell">
+        <div class="pg-support">
+          <div class="pg-support-item"><span class="pg-badge pg-badge-success">Included</span><strong>Free delivery</strong><span class="pg-muted">Tracked delivery on every current model.</span></div>
+          <div class="pg-support-item"><span class="pg-badge pg-badge-warning">Eligible</span><strong>Education pricing</strong><span class="pg-muted">A considered bundle for learning and making.</span></div>
+          <div class="pg-support-item"><span class="pg-badge">Book online</span><strong>Expert setup</strong><span class="pg-muted">Prepare your workflow in one focused session.</span></div>
+        </div>
+        <div class="pg-cta-band">
+          <h2 class="pg-heading">One system. Your way of making.</h2>
+          <p class="pg-copy">Start with the model that fits today, then add only what your workflow needs.</p>
+          <div class="pg-actions"><a class="pg-btn pg-btn-primary" href="#products">Choose a model</a></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pg-footer">
+    <div class="pg-shell">
+      <strong>Pinguo</strong>
+      <nav class="pg-footer-links" aria-label="Footer navigation">
+        <a href="#products">Products</a>
+        <a href="#compare">Compare</a>
+        <a href="#support">Support</a>
+      </nav>
+      <p>Reference prototype. Product imagery and commerce behavior are placeholders.</p>
+    </div>
+  </footer>
+
+  <dialog class="pg-dialog" id="setup-dialog" aria-labelledby="setup-dialog-title">
+    <div class="pg-dialog-inner">
+      <p class="pg-eyebrow">Setup review</p>
+      <h2 class="pg-subheading" id="setup-dialog-title">Confirm your guided setup preference.</h2>
+      <p class="pg-muted">This prototype does not submit or store personal information.</p>
+      <div class="pg-dialog-actions">
+        <button class="pg-btn pg-btn-secondary" id="close-dialog" type="button">Cancel</button>
+        <button class="pg-btn pg-btn-primary" id="confirm-dialog" type="button">Confirm demo</button>
+      </div>
+    </div>
+  </dialog>
+  <div class="pg-toast" id="demo-toast" role="status" aria-live="polite">Demo preference confirmed. Nothing was submitted.</div>
+
+  <script>
+    const app = document.getElementById('app');
+    const themeSelect = document.getElementById('theme-select');
+    const themeClasses = ['pg-theme-pinguo-default', 'pg-theme-editorial-dark', 'pg-theme-warm-editorial'];
+    themeSelect.addEventListener('change', () => {
+      app.classList.remove(...themeClasses);
+      app.classList.add(`pg-theme-${themeSelect.value}`);
+    });
+
+    const search = document.getElementById('product-search');
+    const emptyState = document.getElementById('empty-state');
+    const resultSummary = document.getElementById('result-summary');
+    search.addEventListener('input', () => {
+      const query = search.value.trim().toLowerCase();
+      let visible = 0;
+      document.querySelectorAll('[data-product]').forEach((card) => {
+        const show = !query || card.dataset.product.includes(query);
+        card.hidden = !show;
+        if (show) visible += 1;
+      });
+      emptyState.hidden = visible > 0;
+      resultSummary.textContent = `${visible} ${visible === 1 ? 'product' : 'products'}`;
+    });
+
+    const tabs = [...document.querySelectorAll('[role="tab"]:not(:disabled)')];
+    const activateTab = (tab) => {
+      tabs.forEach((item) => {
+        const selected = item === tab;
+        item.setAttribute('aria-selected', String(selected));
+        document.getElementById(item.getAttribute('aria-controls')).hidden = !selected;
+      });
+    };
+    tabs.forEach((tab, index) => {
+      tab.addEventListener('click', () => activateTab(tab));
+      tab.addEventListener('keydown', (event) => {
+        if (!['ArrowLeft', 'ArrowRight'].includes(event.key)) return;
+        event.preventDefault();
+        const offset = event.key === 'ArrowRight' ? 1 : -1;
+        const next = tabs[(index + offset + tabs.length) % tabs.length];
+        next.focus();
+        activateTab(next);
+      });
+    });
+
+    const dialog = document.getElementById('setup-dialog');
+    const toast = document.getElementById('demo-toast');
+    document.getElementById('open-dialog').addEventListener('click', () => dialog.showModal());
+    document.getElementById('close-dialog').addEventListener('click', () => dialog.close());
+    document.getElementById('confirm-dialog').addEventListener('click', () => {
+      dialog.close();
+      toast.classList.add('pg-is-visible');
+      window.setTimeout(() => toast.classList.remove('pg-is-visible'), 2200);
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 3,
+  "name": "Structured Blue",
+  "slug": "antd-compatible",
+  "mode": "light",
+  "intent": "Structured enterprise clarity with a confident blue action color and predictable hierarchy.",
+  "tokens": {
+    "background": "#f5f5f5",
+    "surface": "#ffffff",
+    "surfaceStrong": "#fafafa",
+    "foreground": "#1f1f1f",
+    "mutedForeground": "#595959",
+    "primary": "#0958d9",
+    "primaryForeground": "#ffffff",
+    "border": "#f0f0f0",
+    "success": "#237804",
+    "error": "#a8071a",
+    "warning": "#8c4a00",
+    "radius": "0.8rem",
+    "density": "compact",
+    "motionIntensity": "restrained",
+    "imageTreatment": "Clean white surfaces, clear hierarchy, and restrained data visualization.",
+    "copyTone": "Certain, structured, and outcome-focused."
+  },
+  "rules": [
+    "Make hierarchy predictable across lists, forms, and results.",
+    "Use blue for processing and primary action states; never rely on color alone.",
+    "Keep modal, table, and form alignment consistent across responsive breakpoints."
+  ]
+}
+

@@ -1,0 +1,19 @@
+{
+  "name": "Warm maker collection",
+  "product": "A limited camera and accessory collection for everyday creators.",
+  "audience": "Design-conscious adults who value tactile materials and simple workflows.",
+  "platform": "responsive-web",
+  "baseTheme": "pinguo-default",
+  "mood": ["warm", "editorial", "tactile", "quiet"],
+  "density": "balanced",
+  "contrast": "balanced",
+  "shape": "soft",
+  "imageDirection": "Natural side light, warm materials, close detail, and uncluttered backgrounds.",
+  "motion": "restrained",
+  "copyTone": "Considered and descriptive without lifestyle filler.",
+  "constraints": [
+    "Keep primary actions visually distinct.",
+    "Meet WCAG AA contrast.",
+    "Do not use third-party product names or trademarks."
+  ]
+}

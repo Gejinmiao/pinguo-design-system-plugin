@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 3,
+  "sections": {
+    "hero": {
+      "className": "pg-hero",
+      "variants": ["product", "store", "campaign"],
+      "anatomy": ["eyebrow", "heading", "supporting-copy", "actions", "media"],
+      "allowedComponents": ["button", "badge"]
+    },
+    "feature-grid": {
+      "className": "pg-feature-grid",
+      "variants": ["2-up", "3-up", "4-up"],
+      "anatomy": ["section-heading", "feature-items"],
+      "allowedComponents": ["card", "badge"]
+    },
+    "support-strip": {
+      "className": "pg-support",
+      "variants": ["2-up", "3-up", "4-up"],
+      "anatomy": ["support-item", "title", "description", "optional-link"],
+      "allowedComponents": ["button"]
+    },
+    "footer": {
+      "className": "pg-footer",
+      "variants": ["compact", "multi-column"],
+      "anatomy": ["brand", "navigation", "legal-copy"],
+      "allowedComponents": ["navigation"]
+    },
+    "category-rail": {
+      "className": "pg-category-rail",
+      "variants": ["links", "chips"],
+      "anatomy": ["label", "scrolling-items"],
+      "allowedComponents": ["button", "badge"]
+    },
+    "search-filter": {
+      "className": "pg-search-filter",
+      "variants": ["search", "search-and-filters"],
+      "anatomy": ["search", "filters", "result-summary"],
+      "allowedComponents": ["input", "select", "choice", "button"]
+    },
+    "story-sequence": {
+      "className": "pg-story-sequence",
+      "variants": ["alternating", "continuous"],
+      "anatomy": ["story-blocks"],
+      "allowedComponents": ["card", "button", "badge"]
+    },
+    "feature-stripe": {
+      "className": "pg-feature-stripe",
+      "variants": ["icons", "metrics"],
+      "anatomy": ["feature-cells"],
+      "allowedComponents": ["badge"]
+    },
+    "quote-proof": {
+      "className": "pg-quote-proof",
+      "variants": ["quote", "metric", "logo-proof"],
+      "anatomy": ["evidence", "attribution"],
+      "allowedComponents": ["card", "badge"]
+    },
+    "cta-band": {
+      "className": "pg-cta-band",
+      "variants": ["light", "contrast"],
+      "anatomy": ["heading", "supporting-copy", "actions"],
+      "allowedComponents": ["button"]
+    }
+  }
+}

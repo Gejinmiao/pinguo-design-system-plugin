@@ -1,0 +1,47 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://pinguo.example/schemas/theme.schema.json",
+  "title": "Pinguo Theme",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "name", "slug", "mode", "intent", "tokens", "rules"],
+  "properties": {
+    "schemaVersion": {"const": 3},
+    "name": {"type": "string", "minLength": 1, "maxLength": 80},
+    "slug": {"type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"},
+    "mode": {"enum": ["light", "dark"]},
+    "intent": {"type": "string", "minLength": 1, "maxLength": 240},
+    "tokens": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["background", "surface", "surfaceStrong", "foreground", "mutedForeground", "primary", "primaryForeground", "border", "success", "error", "warning", "radius", "density", "motionIntensity", "imageTreatment", "copyTone"],
+      "properties": {
+        "background": {"$ref": "#/$defs/color"},
+        "surface": {"$ref": "#/$defs/color"},
+        "surfaceStrong": {"$ref": "#/$defs/color"},
+        "foreground": {"$ref": "#/$defs/color"},
+        "mutedForeground": {"$ref": "#/$defs/color"},
+        "primary": {"$ref": "#/$defs/color"},
+        "primaryForeground": {"$ref": "#/$defs/color"},
+        "border": {"$ref": "#/$defs/color"},
+        "success": {"$ref": "#/$defs/color"},
+        "error": {"$ref": "#/$defs/color"},
+        "warning": {"$ref": "#/$defs/color"},
+        "radius": {"enum": ["0.5rem", "0.8rem", "1.2rem"]},
+        "density": {"enum": ["compact", "balanced", "airy"]},
+        "motionIntensity": {"enum": ["minimal", "restrained", "expressive"]},
+        "imageTreatment": {"type": "string", "minLength": 1, "maxLength": 280},
+        "copyTone": {"type": "string", "minLength": 1, "maxLength": 240}
+      }
+    },
+    "rules": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 12,
+      "items": {"type": "string", "minLength": 1, "maxLength": 220}
+    }
+  },
+  "$defs": {
+    "color": {"type": "string", "pattern": "^#[0-9a-fA-F]{6}$"}
+  }
+}

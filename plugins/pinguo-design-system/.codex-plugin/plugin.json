@@ -1,0 +1,38 @@
+{
+  "name": "pinguo-design-system",
+  "version": "1.0.0+codex.20260823075019",
+  "description": "Agent-ready Pinguo design tokens, component contracts, page patterns, themes, and scoped CSS for responsive websites.",
+  "author": {
+    "name": "Gejinmiao",
+    "url": "https://github.com/oliblue-evan"
+  },
+  "repository": "https://github.com/oliblue-evan/pinguo-design-system",
+  "license": "MIT",
+  "keywords": [
+    "pinguo",
+    "design-system",
+    "design-tokens",
+    "responsive-web",
+    "accessibility",
+    "agent-ready"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Pinguo Design System",
+    "shortDescription": "Generate responsive websites with Pinguo's visual system.",
+    "longDescription": "Provides Pinguo design tokens, accessible component and layout contracts, page patterns, themes, scoped CSS, and a reference implementation for agent-assisted website generation.",
+    "developerName": "Gejinmiao",
+    "category": "Design",
+    "capabilities": [
+      "Generate",
+      "Theme",
+      "Accessibility"
+    ],
+    "defaultPrompt": [
+      "Build a responsive Pinguo-style product landing page.",
+      "Apply a Pinguo theme to this existing page.",
+      "Review this UI against the Pinguo design contracts."
+    ],
+    "brandColor": "#0066CC"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 3,
+  "name": "Pinguo Default",
+  "slug": "pinguo-default",
+  "mode": "light",
+  "intent": "Premium product storytelling with quiet commerce emphasis.",
+  "tokens": {
+    "background": "#ffffff",
+    "surface": "#ffffff",
+    "surfaceStrong": "#f2f2f7",
+    "foreground": "#1d1d1f",
+    "mutedForeground": "#6e6e73",
+    "primary": "#0066cc",
+    "primaryForeground": "#ffffff",
+    "border": "#e5e5ea",
+    "success": "#2f6b4a",
+    "error": "#c9342f",
+    "warning": "#9a5b00",
+    "radius": "1.2rem",
+    "density": "airy",
+    "motionIntensity": "restrained",
+    "imageTreatment": "centered product photography on white, black, or natural light",
+    "copyTone": "calm, exact, editorial commerce"
+  },
+  "rules": [
+    "Use one primary CTA per visual surface.",
+    "Keep accent color concentrated in actions and selected states.",
+    "Alternate neutral surfaces to create pace without decorative noise."
+  ]
+}

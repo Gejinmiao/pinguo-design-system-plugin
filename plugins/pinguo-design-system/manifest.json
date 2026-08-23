@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 3,
+  "id": "pinguo-design-system",
+  "name": "Pinguo Design System",
+  "slug": "pinguo-design-system",
+  "status": "agent-ready",
+  "purpose": "A portable, constrained system for generating coherent responsive websites and new Pinguo-compatible themes.",
+  "brand": {
+    "name": "Pinguo",
+    "positioning": "A consumer imaging ecosystem with calm, premium product storytelling.",
+    "inspiration": "Restrained, product-led retail clarity without copying third-party trademarks, products, or copyrighted assets."
+  },
+  "platforms": [
+    "responsive-web"
+  ],
+  "sourceOfTruth": {
+    "primitives": "tokens/source.json",
+    "themes": "themes/",
+    "libraryAdapters": "integrations/library-adapters.json",
+    "generated": [
+      "colors_and_type.css",
+      "css.json"
+    ]
+  },
+  "agentEntrypoints": [
+    "AGENTS.md",
+    "SKILL.md",
+    "README.md",
+    "integrations/README.md"
+  ],
+  "contracts": {
+    "components": "components/contracts.json",
+    "layout": "components/layout-primitives.json",
+    "sections": "patterns/section-contracts.json",
+    "pages": "patterns/page-composition.json",
+    "libraryAdapters": "integrations/library-adapters.json"
+  },
+  "schemas": {
+    "styleBrief": "schemas/style-brief.schema.json",
+    "theme": "schemas/theme.schema.json"
+  },
+  "themes": [
+    "themes/pinguo-default.json",
+    "themes/editorial-dark.json",
+    "themes/warm-editorial.json",
+    "themes/tdesign-compatible.json",
+    "themes/arco-compatible.json",
+    "themes/semi-compatible.json",
+    "themes/antd-compatible.json",
+    "themes/shadcn-compatible.json"
+  ],
+  "productionStyles": "styles/components.scoped.css",
+  "example": "examples/agent-demo.html",
+  "releaseBundle": ".",
+  "commands": {
+    "generate": "node scripts/generate-tokens.mjs",
+    "check": "node scripts/check-design-system.mjs",
+    "build": "node scripts/build-release.mjs"
+  },
+  "releaseExcludes": []
+}

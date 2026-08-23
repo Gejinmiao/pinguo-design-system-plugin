@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 3,
+  "name": "Open Zinc",
+  "slug": "shadcn-compatible",
+  "mode": "light",
+  "intent": "Source-owned, neutral operations UI where composable primitives and local control lead the visual language.",
+  "tokens": {
+    "background": "#fafafa",
+    "surface": "#ffffff",
+    "surfaceStrong": "#f4f4f5",
+    "foreground": "#18181b",
+    "mutedForeground": "#71717a",
+    "primary": "#18181b",
+    "primaryForeground": "#ffffff",
+    "border": "#e4e4e7",
+    "success": "#15803d",
+    "error": "#dc2626",
+    "warning": "#a16207",
+    "radius": "0.8rem",
+    "density": "balanced",
+    "motionIntensity": "minimal",
+    "imageTreatment": "Neutral zinc surfaces, source-owned primitives, and minimal decorative treatment.",
+    "copyTone": "Direct, composable, and transparent."
+  },
+  "rules": [
+    "Prefer local source components that can be inspected and extended in the project.",
+    "Use zinc contrast and borders to establish hierarchy before adding color.",
+    "Keep all component states explicit in source and preserve keyboard behavior."
+  ]
+}
+

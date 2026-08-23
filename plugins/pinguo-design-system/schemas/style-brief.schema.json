@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://pinguo.example/schemas/style-brief.schema.json",
+  "title": "Pinguo Style Brief",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["name", "product", "audience", "platform", "mood"],
+  "properties": {
+    "name": {"type": "string", "minLength": 1, "maxLength": 80},
+    "product": {"type": "string", "minLength": 1, "maxLength": 240},
+    "audience": {"type": "string", "minLength": 1, "maxLength": 240},
+    "platform": {"const": "responsive-web"},
+    "baseTheme": {"enum": ["pinguo-default", "editorial-dark", "warm-editorial"]},
+    "mood": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 4,
+      "uniqueItems": true,
+      "items": {"type": "string", "minLength": 2, "maxLength": 40}
+    },
+    "density": {"enum": ["compact", "balanced", "airy"]},
+    "contrast": {"enum": ["soft", "balanced", "high"]},
+    "shape": {"enum": ["precise", "soft", "expressive"]},
+    "imageDirection": {"type": "string", "maxLength": 280},
+    "motion": {"enum": ["minimal", "restrained", "expressive"]},
+    "copyTone": {"type": "string", "maxLength": 240},
+    "constraints": {
+      "type": "array",
+      "maxItems": 12,
+      "items": {"type": "string", "maxLength": 180}
+    }
+  }
+}

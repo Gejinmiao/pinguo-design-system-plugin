@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 3,
+  "manifest": "manifest.json",
+  "agentContract": "AGENTS.md",
+  "skill": "SKILL.md",
+  "tokenSource": "tokens/source.json",
+  "tokenCSS": "colors_and_type.css",
+  "tokenJSON": "css.json",
+  "componentContract": "components/contracts.json",
+  "layoutContract": "components/layout-primitives.json",
+  "sectionContract": "patterns/section-contracts.json",
+  "pagePatterns": "patterns/page-composition.json",
+  "productionCSS": "styles/components.scoped.css",
+  "libraryAdapters": "integrations/library-adapters.json",
+  "integrationGuide": "integrations/README.md",
+  "sourceTemplates": "integrations/shadcn/",
+  "example": "examples/agent-demo.html",
+  "releaseBundle": ".",
+  "classPrefix": "pg"
+}

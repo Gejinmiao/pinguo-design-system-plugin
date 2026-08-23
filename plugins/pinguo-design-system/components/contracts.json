@@ -1,0 +1,202 @@
+{
+  "schemaVersion": 3,
+  "principles": [
+    "Whitespace carries hierarchy more than separators.",
+    "Primary actions are rounded capsules with a single clear purpose.",
+    "Surfaces are border-defined and shadow-light at rest.",
+    "Accent color is concentrated in action and selected states.",
+    "Every documented state must remain understandable without color alone."
+  ],
+  "components": {
+    "button": {
+      "className": "pg-btn",
+      "role": "action",
+      "anatomy": ["label", "optional-icon", "loading-indicator"],
+      "variants": ["primary", "secondary", "text"],
+      "states": ["default", "hover", "focus", "disabled", "loading"],
+      "requiredSelectors": [".pg-btn", ".pg-btn:hover", ".pg-btn:disabled", ".pg-btn.pg-is-loading"],
+      "rules": ["Use one primary button per surface.", "Use buttons for actions and links for navigation."],
+      "accessibility": ["Expose loading with aria-busy.", "Keep labels concise and distinguish disabled state from loading."]
+    },
+    "card": {
+      "className": "pg-card",
+      "role": "surface",
+      "anatomy": ["eyebrow", "title", "body", "media", "meta", "cta"],
+      "variants": ["standard", "media", "feature", "dark"],
+      "states": ["default", "hover", "disabled"],
+      "requiredSelectors": [".pg-card", ".pg-card:hover", ".pg-card.pg-is-disabled"],
+      "rules": ["Use spacing before dividers.", "Do not make a whole card clickable when it contains multiple actions."],
+      "accessibility": ["Use a meaningful heading.", "Expose disabled interactive cards with aria-disabled."]
+    },
+    "input": {
+      "className": "pg-input",
+      "role": "form-control",
+      "anatomy": ["label", "control", "help-or-error"],
+      "variants": ["text", "email", "search"],
+      "states": ["default", "focus", "disabled", "error"],
+      "requiredSelectors": [".pg-input", ".pg-input:focus", ".pg-input:disabled", ".pg-field.pg-has-error"],
+      "rules": ["Use a visible label.", "Place help or error text after the control."],
+      "accessibility": ["Associate messages with aria-describedby.", "Set aria-invalid when validation fails."]
+    },
+    "textarea": {
+      "className": "pg-textarea",
+      "role": "form-control",
+      "anatomy": ["label", "control", "help-or-error"],
+      "variants": ["default"],
+      "states": ["default", "focus", "disabled", "error"],
+      "requiredSelectors": [".pg-textarea", ".pg-textarea:focus", ".pg-textarea:disabled", ".pg-field.pg-has-error"],
+      "rules": ["Use for multi-line input only."],
+      "accessibility": ["Use a visible label and announce errors."]
+    },
+    "select": {
+      "className": "pg-select",
+      "role": "form-control",
+      "anatomy": ["label", "select", "help-or-error"],
+      "variants": ["default", "compact"],
+      "states": ["default", "focus", "disabled", "error"],
+      "requiredSelectors": [".pg-select", ".pg-select:focus", ".pg-select:disabled", ".pg-field.pg-has-error"],
+      "rules": ["Prefer native select behavior for simple choices."],
+      "accessibility": ["Use a visible label and preserve keyboard selection."]
+    },
+    "choice": {
+      "className": "pg-choice",
+      "role": "checkbox-or-radio",
+      "anatomy": ["control", "label", "optional-description"],
+      "variants": ["checkbox", "radio"],
+      "states": ["default", "focus", "checked", "disabled"],
+      "requiredSelectors": [".pg-choice", ".pg-choice input:focus-visible", ".pg-choice input:disabled"],
+      "rules": ["Use native checkbox or radio controls."],
+      "accessibility": ["Group related radios with fieldset and legend."]
+    },
+    "navigation": {
+      "className": "pg-nav",
+      "role": "navigation",
+      "anatomy": ["brand", "primary-links", "utility-actions"],
+      "variants": ["global", "subnav", "tabbar"],
+      "states": ["default", "hover", "active", "disabled"],
+      "requiredSelectors": [".pg-nav", ".pg-nav-link:hover", ".pg-nav-link[aria-current=\"page\"]", ".pg-nav-link[aria-disabled=\"true\"]"],
+      "rules": ["Keep global navigation compact.", "Allow secondary navigation to scroll on narrow screens."],
+      "accessibility": ["Use nav landmarks and aria-current.", "Keep all targets at least 44×44px."]
+    },
+    "breadcrumb": {
+      "className": "pg-breadcrumb",
+      "role": "navigation",
+      "anatomy": ["list", "link", "current-page"],
+      "variants": ["default"],
+      "states": ["default", "current"],
+      "requiredSelectors": [".pg-breadcrumb", ".pg-breadcrumb [aria-current=\"page\"]"],
+      "rules": ["Use only when hierarchy improves orientation."],
+      "accessibility": ["Label the nav as Breadcrumb and mark the current page."]
+    },
+    "tabs": {
+      "className": "pg-tabs",
+      "role": "view-switcher",
+      "anatomy": ["tablist", "tab", "tabpanel"],
+      "variants": ["line", "pill"],
+      "states": ["default", "hover", "selected", "disabled"],
+      "requiredSelectors": [".pg-tabs", ".pg-tab[aria-selected=\"true\"]", ".pg-tab:disabled"],
+      "rules": ["Use for peer views, not step-by-step tasks."],
+      "accessibility": ["Connect tabs and panels with ARIA and support keyboard navigation."]
+    },
+    "accordion": {
+      "className": "pg-accordion",
+      "role": "disclosure",
+      "anatomy": ["summary", "panel"],
+      "variants": ["default"],
+      "states": ["closed", "open", "disabled"],
+      "requiredSelectors": [".pg-accordion", ".pg-accordion[open]"],
+      "rules": ["Prefer native details and summary for simple disclosure."],
+      "accessibility": ["Keep the summary understandable without the panel content."]
+    },
+    "badge": {
+      "className": "pg-badge",
+      "role": "status-label",
+      "anatomy": ["label"],
+      "variants": ["neutral", "success", "warning", "error"],
+      "states": ["default"],
+      "requiredSelectors": [".pg-badge", ".pg-badge-success"],
+      "rules": ["Keep labels short and pair color with text."],
+      "accessibility": ["Do not use a badge as the only status announcement for dynamic changes."]
+    },
+    "alert": {
+      "className": "pg-alert",
+      "role": "status-message",
+      "anatomy": ["title", "message", "optional-action"],
+      "variants": ["info", "success", "warning", "error"],
+      "states": ["default"],
+      "requiredSelectors": [".pg-alert", ".pg-alert-error"],
+      "rules": ["Use alerts for actionable or persistent information."],
+      "accessibility": ["Use role alert only for urgent dynamic content."]
+    },
+    "toast": {
+      "className": "pg-toast",
+      "role": "transient-status",
+      "anatomy": ["message", "optional-action", "dismiss"],
+      "variants": ["info", "success", "error"],
+      "states": ["entering", "visible", "leaving"],
+      "requiredSelectors": [".pg-toast", ".pg-toast.pg-is-visible"],
+      "rules": ["Do not place critical instructions only in a toast."],
+      "accessibility": ["Announce non-urgent messages with role status."]
+    },
+    "modal": {
+      "className": "pg-dialog",
+      "role": "modal-overlay",
+      "anatomy": ["title", "body", "actions", "close"],
+      "variants": ["default", "confirmation"],
+      "states": ["closed", "open"],
+      "requiredSelectors": [".pg-dialog", ".pg-dialog::backdrop"],
+      "rules": ["Use for focused tasks that cannot remain inline."],
+      "accessibility": ["Prefer the native dialog element and provide a visible close action."]
+    },
+    "drawer": {
+      "className": "pg-drawer",
+      "role": "side-overlay",
+      "anatomy": ["title", "body", "actions", "close"],
+      "variants": ["left", "right"],
+      "states": ["closed", "open"],
+      "requiredSelectors": [".pg-drawer", ".pg-drawer.pg-is-open"],
+      "rules": ["Use for secondary tasks and navigation on constrained screens."],
+      "accessibility": ["Manage focus and expose expanded state on the trigger."]
+    },
+    "pagination": {
+      "className": "pg-pagination",
+      "role": "collection-navigation",
+      "anatomy": ["previous", "pages", "next"],
+      "variants": ["numbered", "simple"],
+      "states": ["default", "current", "disabled"],
+      "requiredSelectors": [".pg-pagination", ".pg-pagination [aria-current=\"page\"]"],
+      "rules": ["Use stable URLs when pagination changes content."],
+      "accessibility": ["Label the navigation and identify the current page."]
+    },
+    "data-table": {
+      "className": "pg-data-table",
+      "role": "structured-data",
+      "anatomy": ["caption", "column-header", "row-header", "cell"],
+      "variants": ["default", "compact"],
+      "states": ["default", "selected", "disabled"],
+      "requiredSelectors": [".pg-data-table", ".pg-data-table-wrap"],
+      "rules": ["Use for genuinely tabular information."],
+      "accessibility": ["Use table semantics, captions, and scoped headers."]
+    },
+    "product-grid": {
+      "className": "pg-product-grid",
+      "role": "commerce-collection",
+      "anatomy": ["media", "eyebrow", "title", "price", "availability", "cta"],
+      "variants": ["2-up", "3-up", "4-up", "story"],
+      "states": ["default", "hover", "disabled"],
+      "requiredSelectors": [".pg-product-grid", ".pg-product-card:hover", ".pg-product-card.pg-is-disabled"],
+      "rules": ["Keep price and action in the same scan unit.", "Use tabular figures for prices."],
+      "accessibility": ["Preserve logical mobile reading order and meaningful image alternatives."]
+    },
+    "comparison-table": {
+      "className": "pg-compare",
+      "role": "decision-support",
+      "anatomy": ["model-header", "spec-label", "spec-value", "highlight", "cta"],
+      "variants": ["2-column", "3-column", "4-column", "compact"],
+      "states": ["default", "highlighted", "disabled"],
+      "requiredSelectors": [".pg-compare", ".pg-recommended", ".pg-compare [aria-disabled=\"true\"]"],
+      "rules": ["Highlight one recommended model at most."],
+      "accessibility": ["Use table semantics and name the recommendation in text."]
+    }
+  }
+}

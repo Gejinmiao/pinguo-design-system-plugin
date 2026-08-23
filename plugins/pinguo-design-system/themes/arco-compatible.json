@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 3,
+  "name": "Practical Cobalt",
+  "slug": "arco-compatible",
+  "mode": "light",
+  "intent": "Practical and flexible operations UI with crisp cobalt actions and quiet neutral surfaces.",
+  "tokens": {
+    "background": "#f7f8fa",
+    "surface": "#ffffff",
+    "surfaceStrong": "#f2f3f5",
+    "foreground": "#1d2129",
+    "mutedForeground": "#646a73",
+    "primary": "#165dff",
+    "primaryForeground": "#ffffff",
+    "border": "#e5e6eb",
+    "success": "#006b1b",
+    "error": "#a61b1b",
+    "warning": "#8a4300",
+    "radius": "0.5rem",
+    "density": "balanced",
+    "motionIntensity": "restrained",
+    "imageTreatment": "Neutral product and data surfaces with crisp cobalt accents and pragmatic visual grouping.",
+    "copyTone": "Practical, concise, and configurable."
+  },
+  "rules": [
+    "Prefer clear utility over ornament and keep controls easy to scan.",
+    "Use cobalt for the next action and neutral fills for secondary actions.",
+    "Allow flexible layouts while keeping table columns and filters aligned."
+  ]
+}
+
